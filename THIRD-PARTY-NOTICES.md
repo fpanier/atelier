@@ -1,6 +1,6 @@
 # Third-party notices
 
-All under the MIT licence, whose text follows the list.
+Libraries, all under the MIT licence, whose text follows the list.
 
 - prosemirror-collab 1.3.1. Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 - prosemirror-commands 1.7.3. Copyright (C) 2015-2017 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
@@ -19,6 +19,10 @@ All under the MIT licence, whose text follows the list.
 - rope-sequence 1.3.4. Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin>
 - w3c-keyname 2.2.8. Copyright (C) 2016 by Marijn Haverbeke <marijn@haverbeke.berlin> and others
 - @handlewithcare/prosemirror-suggest-changes 0.1.8, adapted. Copyright (c) 2025 Handle with Care Collective
+
+## Word templates
+
+The Word templates (`modeles/*.docx`) are adapted from `reference.docx`, a data file of pandoc (https://pandoc.org), Copyright (C) 2006-2024 John MacFarlane and contributors. They stay under pandoc's licence, the GNU General Public License, version 2 or later: see [COPYING-pandoc.md](COPYING-pandoc.md). The MIT licence of Atelier does not apply to them. The script that adapts them is `source/modeles/fabriquer.py`.
 
 ## Text of the MIT licence
 
