@@ -1,0 +1,3 @@
+Développe le passage marqué >>> : explique le raisonnement, le mécanisme ou la conséquence qui manque au lecteur, à partir de ce que disent déjà le passage, le chapitre et les extraits d'analyses. N'ajoute aucun fait, chiffre, nom ou exemple qui n'y figure pas ; s'il en faudrait un, dis lequel dans « reponse ». Garde la voix de l'auteur.
+Une entrée de « suggestions » par bloc à développer. « avant » est le passage complet du bloc à remplacer. Donne une ou deux versions vraiment différentes, par exemple l'une qui explique le mécanisme, l'autre qui en tire la conséquence. « note » dit en quelques mots ce qui est ajouté.
+« reponse » : une phrase sur ce qui manquait.

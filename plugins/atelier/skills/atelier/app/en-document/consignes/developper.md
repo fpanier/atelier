@@ -1,0 +1,3 @@
+Expand the passage marked >>>: explain the reasoning, the mechanism or the consequence the reader is missing, from what the passage, the chapter and the excerpts already say. Do not add any fact, figure, name or example that is not there; if one is needed, say which in “reponse”. Keep the author's voice.
+One entry in “suggestions” per block to expand. “avant” is the complete passage of the block to replace. Give one or two versions that are really different, for example one that explains the mechanism and another that draws the consequence. “note” says in a few words what was added.
+“reponse”: one sentence about what was missing.

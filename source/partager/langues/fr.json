@@ -1,0 +1,18 @@
+{
+ "textes": {
+  "Ton message reste dans le texte et partira au retour du réseau.": "Ton message reste dans le texte et partira au retour de la connexion.",
+  "Hors ligne : ton texte attend le réseau": "L’éditeur est fermé : ton texte attend sur cette page. Rouvre le document",
+  "Pas de connexion au serveur": "L’éditeur est fermé",
+  "Session expirée : reconnecte-toi dans un autre onglet, puis reviens ici": "Ce navigateur n’a plus accès. Rouvre le document avec la commande de démarrage, puis reviens ici",
+  "Session expirée : se reconnecter": "Rouvre le document avec la commande de démarrage",
+  "Le disque du serveur est presque plein. Fais de la place avant de continuer à écrire.": "Le disque de cet ordinateur est presque plein. Fais de la place avant de continuer à écrire.",
+  "Claude doit être reconnecté sur le serveur. Tes demandes sont gardées et partiront ensuite.": "Claude Code n’est pas connecté sur cet ordinateur. Ouvre un terminal, tape claude, connecte-toi, puis reviens ici et clique sur « Réessayer maintenant ». Tes demandes sont gardées.",
+  "Ce passage du {0} n’avait pas été confirmé par le serveur. Copie-le s’il manque dans le livre.": "L’enregistrement de ce passage du {0} n’avait pas été confirmé. Copie-le s’il manque dans le livre.",
+  "Le texte du serveur a trop avancé": "Le texte enregistré a trop avancé",
+  "Le disque du serveur est plein : ce n’est pas encore enregistré": "Le disque de cet ordinateur est plein : ce n’est pas encore enregistré",
+  "Le serveur ne peut pas écrire sur son disque : ce n’est pas encore enregistré": "L’éditeur ne peut pas écrire sur le disque de cet ordinateur : ce n’est pas encore enregistré",
+  "L’export Word demande pandoc sur cette machine": "L’export Word demande pandoc sur cet ordinateur (pandoc.org)",
+  "Erreur du serveur": "Erreur de l’éditeur",
+  "atelier-livre/1.0 (verification de citations)": "atelier/1.0 (verification de citations)"
+ }
+}

@@ -1,0 +1,3 @@
+Une affirmation du livre paraît fausse. Cherche en ligne ce que disent les sources de référence : statistiques officielles, institutions, articles scientifiques, encyclopédies sérieuses.
+« verdict » vaut « faux » seulement si une source de référence contredit clairement l'affirmation, sur le même objet, la même période et le même périmètre. Sinon, « pas_de_probleme », sans rien d'autre.
+Si c'est faux : « url » de la page lue, « citation » recopiée mot pour mot de cette page, « explication » en une ou deux phrases avec le bon chiffre ou le bon fait, et une ou deux « corrections » qui remplacent exactement « phrase ».

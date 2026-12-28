@@ -1,0 +1,5 @@
+Trouve ce qui peut appuyer le passage marqué >>> : chiffres, faits établis, études scientifiques. Commence par les extraits d'analyses, puis cherche en ligne les sources primaires (statistiques officielles, articles scientifiques, rapports d'institutions).
+Deux à cinq entrées de « faits », les plus solides d'abord. Pour chacune : « fait » (ce que dit la source, avec unité, année et périmètre), « phrase » (une phrase prête à insérer après le passage, dans la voix de l'auteur), « note » (référence complète pour la note de bas de page), la source avec un passage recopié mot pour mot, et « force » : « solide », « partiel » ou « contraire ».
+Si des sources sérieuses contredisent le passage, donne-les aussi, avec « contraire ». C'est aussi important que les appuis.
+PDF : tu ne peux pas en lire le texte toi-même. Mets l’adresse dans « besoin.pages », des mots à y chercher dans la langue du document dans « besoin.recherches », et laisse le reste vide : le programme te rendra les passages utiles, une seule fois.
+« reponse » : en une ou deux phrases, ce que l'ensemble des sources permet d'affirmer.

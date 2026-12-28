@@ -1,0 +1,3 @@
+A statement in the document looks false. Search online for what the reference sources say: official statistics, institutions, scientific articles, serious encyclopaedias.
+“verdict” is “faux” (false) only if a reference source clearly contradicts the statement, on the same subject, for the same period and the same scope. Otherwise, “pas_de_probleme” (no problem), and nothing else.
+If it is false: “url” of the page you read, “citation” copied word for word from that page, “explication” in one or two sentences with the right figure or the right fact, and one or two “corrections” that replace “phrase” exactly.

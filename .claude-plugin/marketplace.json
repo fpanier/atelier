@@ -1,0 +1,14 @@
+{
+  "name": "atelier",
+  "owner": { "name": "fpanier" },
+  "metadata": { "description": "Atelier, a local editor where you and Claude write in the same text. Un éditeur local où Claude et toi écrivez dans le même texte." },
+  "plugins": [
+    {
+      "name": "atelier",
+      "source": "./plugins/atelier",
+      "description": "Write a document or a book with Claude in the same live text, on your own computer: comments that change the text, live proofreading, sourced fact alerts, Word export. English and French.",
+      "category": "productivity",
+      "keywords": ["writing", "editor", "book", "document", "proofreading", "fact-checking", "français"]
+    }
+  ]
+}

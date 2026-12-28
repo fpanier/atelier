@@ -1,0 +1,5 @@
+Find what can support the passage marked >>>: figures, established facts, scientific studies. Start with the excerpts from the author's sources, then search online for primary sources (official statistics, scientific articles, reports from institutions).
+Two to five entries in “faits” (facts), the strongest first. For each one: “fait” (what the source says, with unit, year and scope), “phrase” (a sentence ready to insert after the passage, in the author's voice), “note” (the full reference for the footnote), the source with a passage copied word for word, and “force”: “solide” (solid), “partiel” (partial) or “contraire” (contradicts the passage).
+If serious sources contradict the passage, give them too, with “contraire”. This matters as much as the support.
+PDF: you cannot read its text yourself. Put the address in “besoin.pages”, words to look for in it, in the language of the document, in “besoin.recherches”, and leave the rest empty: the program will give you the useful passages, once.
+“reponse”: in one or two sentences, what the sources taken together allow the author to state.

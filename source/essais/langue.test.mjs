@@ -1,0 +1,14 @@
+// What the live proofreader may change without asking, in English. When in doubt, the author's text stays.
+import { test } from 'node:test'; import assert from 'node:assert/strict'; import { toutEvident } from '../variantes/en-document/serveur/evidence.mjs'; import { correctionClaire, sansNumeros } from '../variantes/en-document/serveur/taches.mjs'
+const juge = (avant, apres) => toutEvident(avant, [0, avant.length], apres, {})
+test('obvious mistakes are corrected', () => { for (const [a, b] of [
+  ['We saw teh results.', 'We saw the results.'], ['It dont work.', "It don't work."], ['We recieved it.', 'We received it.'], ['The results was clear.', 'The results were clear.'], ['Many ppl came bc of it.', 'Many people came because of it.'], ['Then i left on monday.', 'Then I left on Monday.'],
+  ['The the plan holds.', 'The plan holds.'], ['It is alot of work.', 'It is a lot of work.'], ['Their is a limit.', 'There is a limit.'], ['We met in the begining.', 'We met in the beginning.'], ['He go there.', 'He goes there.'], ['Im sure of it.', "I'm sure of it."], ['This is nto true.', 'This is not true.'],
+]) assert.ok(juge(a, b), `${a} → ${b}`) })
+test('meaning, spelling variants and choices of the author are left alone', () => { for (const [a, b] of [
+  ['We could do it.', "We couldn't do it."], ['We could do it.', 'We couldnt do it.'], ['It is now clear.', 'It is not clear.'], ['It is not clear.', 'It is now clear.'], ['They are able to pay.', 'They are unable to pay.'], ['There is no doubt.', 'There is doubt.'], ['We never saw it.', 'We ever saw it.'],
+  ['The colour of the centre.', 'The color of the center.'], ['We analyse and organise.', 'We analyze and organize.'], ['We analyze and organize.', 'We analyse and organise.'], ['They travelled and cancelled.', 'They traveled and canceled.'], ['A new programme.', 'A new program.'], ['A grey cheque.', 'A gray check.'], ['It was learnt whilst ageing.', 'It was learned while aging.'],
+  ['A well known fact.', 'A well-known fact.'], ['Send an email.', 'Send an e-mail.'], ['The state decides.', 'The State decides.'], ['It costs 12 euros.', 'It costs 13 euros.'], ['He said “teh end”.', 'He said “the end”.'], ['We may go in march.', 'We may go in March.'],
+]) assert.ok(!juge(a, b), `${a} → ${b}`) })
+test('a correction on request never changes a negation or a figure', () => { assert.ok(correctionClaire('We recieve it.', 'We receive it.')); assert.ok(!correctionClaire('We can pay.', 'We cannot pay.')); assert.ok(!correctionClaire('We do pay.', "We don't pay.")); assert.ok(!correctionClaire('It rose by 3.', 'It rose by 4.')) })
+test('internal numbers never reach the author', () => { assert.equal(sansNumeros('Block 1 contradicts the excerpt 7.', [{ texte: 'One two three four five six seven.' }], new Map([[7, { titre: 'My study' }]])), 'Passage “One two three four five six…” contradicts the source “My study”.') })
